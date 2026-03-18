@@ -1,0 +1,49 @@
+:root {
+  font-family:
+    'Avenir Next', 'Nunito', 'Segoe UI', sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #46566d;
+  background:
+    radial-gradient(circle at top left, rgba(225, 241, 255, 0.92), transparent 34%),
+    radial-gradient(circle at bottom right, rgba(221, 243, 230, 0.9), transparent 28%),
+    linear-gradient(180deg, #f5f9ff 0%, #eef5ff 48%, #f7fbff 100%);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: #f4f8ff;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  appearance: none;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+h1,
+h2,
+p {
+  margin: 0;
+}

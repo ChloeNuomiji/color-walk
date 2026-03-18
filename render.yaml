@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: color-walk-api
+    runtime: python
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    plan: starter
+    envVars:
+      - key: COLOR_WALK_ALLOWED_ORIGINS
+        sync: false
+      - key: COLOR_WALK_DATA_DIR
+        value: /var/data/color-walk/data
+      - key: COLOR_WALK_STORAGE_DIR
+        value: /var/data/color-walk/storage
+      - key: COLOR_WALK_DATABASE_PATH
+        value: /var/data/color-walk/data/color_walk.db
